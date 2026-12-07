@@ -1,0 +1,3 @@
+source_id,title,author,date,url_or_archive_id,license,checked_at,notes
+1,Современная векторная карта Благовещенска,Участники OpenStreetMap / OpenFreeMap,2026,https://openfreemap.org,ODbL,07.12.2026,Базовый картографический слой через MapLibre Native
+2,План города Благовещенска,Городская управа / Картографическое заведение,1910,https://commons.wikimedia.org,Public Domain (Общественное достояние),07.12.2026,Исторический растровый слой с геопривязкой поверх OSM
